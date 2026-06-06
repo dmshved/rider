@@ -1,0 +1,7 @@
+IdeaVIM
+Subversion
+hg4idea
+com.mituuz.fuzzier
+com.gmike.visual-studio-2019-dark
+com.jetbrains.rider.plugins.dotnetdisassembler
+com.github.erotourtes.harpoon

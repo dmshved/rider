@@ -1,0 +1,45 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/repos/BookRest" value="true" />
+        <entry key="$USER_HOME$/repos/BookRest/.idea/.idea.BookRest" value="true" />
+        <entry key="$USER_HOME$/repos/ContosoPizza" value="true" />
+        <entry key="$USER_HOME$/repos/ContosoPizza/.idea/.idea.ContosoPizza.dir" value="true" />
+        <entry key="$USER_HOME$/repos/TestApp" value="true" />
+        <entry key="$USER_HOME$/repos/TestApp/.idea/.idea.TestApp" value="true" />
+        <entry key="$USER_HOME$/repos/actionApp" value="true" />
+        <entry key="$USER_HOME$/repos/actionApp/.idea/.idea.actionApp" value="true" />
+        <entry key="$USER_HOME$/repos/bookrest" value="true" />
+        <entry key="$USER_HOME$/repos/bookrest/.idea/.idea.BookRest" value="true" />
+        <entry key="$USER_HOME$/repos/datastructures" value="true" />
+        <entry key="$USER_HOME$/repos/datastructures/.idea/.idea.datastructures.dir" value="true" />
+        <entry key="$USER_HOME$/repos/demo" value="true" />
+        <entry key="$USER_HOME$/repos/demo/.idea/.idea.demo.dir" value="true" />
+        <entry key="$USER_HOME$/repos/demoApp" value="true" />
+        <entry key="$USER_HOME$/repos/demoApp/.idea/.idea.demoApp" value="true" />
+        <entry key="$USER_HOME$/repos/demos" value="true" />
+        <entry key="$USER_HOME$/repos/demos/.idea/.idea.demos" value="true" />
+        <entry key="$USER_HOME$/repos/demosApp" value="true" />
+        <entry key="$USER_HOME$/repos/demosApp/.idea/.idea.demosApp" value="true" />
+        <entry key="$USER_HOME$/repos/dmytroshved" value="true" />
+        <entry key="$USER_HOME$/repos/optionsApp" value="true" />
+        <entry key="$USER_HOME$/repos/optionsApp/.idea/.idea.optionsApp" value="true" />
+        <entry key="$USER_HOME$/repos/xUnitTestsApp" value="true" />
+        <entry key="$USER_HOME$/repos/xUnitTestsApp/.idea/.idea.xUnitTestsApp" value="true" />
+        <entry key="$USER_HOME$/repos/xunittests" value="true" />
+        <entry key="$USER_HOME$/repos/xunittests/.idea/.idea.xunittests.dir" value="true" />
+        <entry key="C:\Users\dshve\RiderProjects\TestApp" value="true" />
+        <entry key="C:\Users\dshve\RiderProjects\TestApp\.idea\.idea.TestApp" value="true" />
+        <entry key="C:\Users\dshve\source\repos\BookRest" value="true" />
+        <entry key="C:\Users\dshve\source\repos\BookRest\.idea\.idea.BookRest" value="true" />
+        <entry key="C:\Users\dshve\source\repos\DIApp" value="true" />
+        <entry key="C:\Users\dshve\source\repos\DIApp\.idea\.idea.DIApp" value="true" />
+        <entry key="C:\Users\dshve\source\repos\Portfolio" value="true" />
+        <entry key="C:\Users\dshve\source\repos\Projects" value="true" />
+        <entry key="C:\Users\dshve\source\repos\Projects\.idea\.idea.Projects" value="true" />
+        <entry key="C:\Users\dshve\source\repos\dmytroshved\dmytroshved" value="true" />
+      </map>
+    </option>
+  </component>
+</application>

@@ -1,0 +1,40 @@
+<application>
+  <component name="ProjectManager">
+    <defaultProject>
+      <component name="Encoding" addBOMForNewFiles="with BOM under Windows, with no BOM otherwise" />
+      <component name="ProjectViewState">
+        <option name="autoscrollFromSource" value="true" />
+        <option name="foldersAlwaysOnTop" value="false" />
+        <option name="hideEmptyMiddlePackages" value="true" />
+        <option name="showLibraryContents" value="true" />
+      </component>
+      <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+      <component name="WindowStateProjectService">
+        <state x="171" y="40" width="900" height="651" key="Rider.NewProjectDialog.Size" timestamp="1778871458057">
+          <screen x="0" y="0" width="1280" height="779" />
+        </state>
+        <state x="342" y="82" key="Rider.NewProjectDialog.Size.ideScale=90" timestamp="1779818573073">
+          <screen x="0" y="0" width="2560" height="1600" />
+        </state>
+        <state x="342" y="82" key="Rider.NewProjectDialog.Size.ideScale=90/0.0.2560.1600" timestamp="1779818573073" />
+        <state x="171" y="40" key="Rider.NewProjectDialog.Size/0.0.1279.778" timestamp="1778310653578" />
+        <state x="171" y="39" key="Rider.NewProjectDialog.Size/0.0.1280.752" timestamp="1776016390533" />
+        <state x="171" y="40" key="Rider.NewProjectDialog.Size/0.0.1280.774" timestamp="1777742606309" />
+        <state x="171" y="40" width="900" height="651" key="Rider.NewProjectDialog.Size/0.0.1280.779" timestamp="1778871458057" />
+        <state x="342" y="82" width="900" height="651" key="Rider.NewProjectDialog.Size/0.0.2560.1600" timestamp="1778822866906" />
+        <state x="135" y="14" key="SettingsEditor" timestamp="1775659007432">
+          <screen x="0" y="0" width="1280" height="752" />
+        </state>
+        <state x="270" y="30" key="SettingsEditor.ideScale=90" timestamp="1780559958853">
+          <screen x="0" y="0" width="2560" height="1600" />
+        </state>
+        <state x="270" y="30" key="SettingsEditor.ideScale=90/0.0.2560.1600" timestamp="1780559958853" />
+        <state x="135" y="14" key="SettingsEditor/0.0.1280.752" timestamp="1775659007432" />
+      </component>
+    </defaultProject>
+  </component>
+</application>

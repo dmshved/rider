@@ -1,0 +1,7 @@
+<keymap version="1" name="Visual Studio copy" parent="Visual Studio">
+  <action id="Build" />
+  <action id="BuildWholeSolutionAction">
+    <keyboard-shortcut first-keystroke="ctrl b" />
+  </action>
+  <action id="org.intellij.plugins.markdown.ui.actions.styling.ToggleBoldAction" />
+</keymap>

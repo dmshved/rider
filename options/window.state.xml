@@ -1,0 +1,122 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.2560.1600@192dpi" width="1052" height="1454" />
+    <size key="GridCell.Tab.0.center.0.0.2560.1600@192dpi" width="1052" height="1454" />
+    <size key="GridCell.Tab.0.right.0.0.2560.1600@192dpi" width="1052" height="1454" />
+    <size key="GridCell.Tab.0.bottom.0.0.2560.1600@192dpi" width="1052" height="1454" />
+    <size key="GridCell.Tab.1.left.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.1.center.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.1.right.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.1.bottom.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.2.left.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.2.center.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.2.right.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.2.bottom.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.3.left.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.3.center.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.3.right.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.3.bottom.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.4.left.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.4.center.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.4.right.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.4.bottom.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.5.left.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.5.center.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.5.right.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.5.bottom.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.6.left.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.6.center.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.6.right.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.6.bottom.0.0.2560.1600@192dpi" width="2560" height="486" />
+    <size key="GridCell.Tab.-1.left.0.0.2560.1600@192dpi" width="2430" height="432" />
+    <size key="GridCell.Tab.-1.center.0.0.2560.1600@192dpi" width="2430" height="432" />
+    <size key="GridCell.Tab.-1.right.0.0.2560.1600@192dpi" width="2430" height="432" />
+    <size key="GridCell.Tab.-1.bottom.0.0.2560.1600@192dpi" width="2430" height="432" />
+    <size key="GridCell.Tab.0.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.0.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.0.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.0.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.1.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.1.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.1.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.1.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.2.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.2.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.2.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.2.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.3.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.3.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.3.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.3.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.4.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.4.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.4.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.4.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.5.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.5.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.5.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.5.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.6.left.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.6.center.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.6.right.0.0.5120.3200@192dpi" width="944" height="1454" />
+    <size key="GridCell.Tab.6.bottom.0.0.5120.3200@192dpi" width="944" height="1454" />
+  </component>
+  <component name="WindowManager">
+    <frame x="0" y="0" width="1280" height="779" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="365" y="274" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogFile" timestamp="1778913927414">
+      <screen x="0" y="0" width="1280" height="800" />
+    </state>
+    <state x="365" y="274" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogFile/0.0.1280.800" timestamp="1778913927414" />
+    <state x="358" y="232" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogFolder" timestamp="1775676818753">
+      <screen x="0" y="0" width="1280" height="752" />
+    </state>
+    <state x="358" y="232" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogFolder/0.0.1280.752" timestamp="1775676818753" />
+    <state x="308" y="187" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogSolution" timestamp="1778909418868">
+      <screen x="0" y="0" width="1280" height="800" />
+    </state>
+    <state x="308" y="176" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogSolution/0.0.1280.752" timestamp="1775389545285" />
+    <state x="308" y="187" key="APPLICATION_WIDE_STORE_#rider.projectView.actions.properties.EditPropertiesDialogSolution/0.0.1280.800" timestamp="1778909418868" />
+    <state x="426" y="167" width="424" height="454" key="FileChooserDialogImpl" timestamp="1778310564356">
+      <screen x="0" y="0" width="1279" height="778" />
+    </state>
+    <state x="427" y="167" key="FileChooserDialogImpl.ideScale=90" timestamp="1780584684881">
+      <screen x="0" y="0" width="1280" height="779" />
+    </state>
+    <state x="427" y="167" key="FileChooserDialogImpl.ideScale=90/0.0.1280.779" timestamp="1780584684881" />
+    <state x="853" y="343" key="FileChooserDialogImpl.ideScale=90/0.0.2560.1600" timestamp="1780558239837" />
+    <state x="426" y="167" key="FileChooserDialogImpl/0.0.1279.778" timestamp="1778310564356" />
+    <state x="426" y="166" width="424" height="454" key="FileChooserDialogImpl/0.0.1280.774" timestamp="1778099438130" />
+    <state x="426" y="172" key="FileChooserDialogImpl/0.0.1280.800" timestamp="1778309101483" />
+    <state width="406" height="143" key="ShowUsagesActions.dimensionServiceKey" timestamp="1779339831424">
+      <screen x="0" y="0" width="2560" height="1600" />
+    </state>
+    <state width="406" height="117" key="ShowUsagesActions.dimensionServiceKey.ideScale=90" timestamp="1780505954678">
+      <screen x="0" y="0" width="2560" height="1600" />
+    </state>
+    <state width="406" height="117" key="ShowUsagesActions.dimensionServiceKey.ideScale=90/0.0.2560.1600" timestamp="1780505954678" />
+    <state width="476" height="744" key="ShowUsagesActions.dimensionServiceKey/0.0.1280.752" timestamp="1775986109696" />
+    <state width="360" height="143" key="ShowUsagesActions.dimensionServiceKey/0.0.1280.774" timestamp="1778180062375" />
+    <state width="395" height="143" key="ShowUsagesActions.dimensionServiceKey/0.0.1280.779" timestamp="1778785461182" />
+    <state width="406" height="143" key="ShowUsagesActions.dimensionServiceKey/0.0.2560.1600" timestamp="1779339831424" />
+    <state x="640" y="400" width="1280" height="800" key="WELCOME_SCREEN" timestamp="1779525619970">
+      <screen x="0" y="0" width="1280" height="779" />
+    </state>
+    <state x="640" y="389" width="1280" height="779" key="WELCOME_SCREEN.ideScale=90" timestamp="1780668475196">
+      <screen x="0" y="0" width="1280" height="779" />
+    </state>
+    <state x="640" y="389" width="1280" height="779" key="WELCOME_SCREEN.ideScale=90/0.0.1280.779" timestamp="1780668475196" />
+    <state x="640" y="400" width="1280" height="800" key="WELCOME_SCREEN.ideScale=90/0.0.1280.800" timestamp="1780339678633" />
+    <state x="640" y="389" width="1280" height="779" key="WELCOME_SCREEN.ideScale=90/0.0.2560.1600" timestamp="1780637360719" />
+    <state x="320" y="389" width="640" height="778" key="WELCOME_SCREEN/0.0.1279.778" timestamp="1778310654952" />
+    <state x="640" y="378" width="1293" height="765" key="WELCOME_SCREEN/0.0.1280.752" timestamp="1777639378423" />
+    <state x="640" y="379" width="1280" height="758" key="WELCOME_SCREEN/0.0.1280.758" timestamp="1777924545527" />
+    <state x="640" y="400" width="1280" height="800" key="WELCOME_SCREEN/0.0.1280.774" timestamp="1778304671726" />
+    <state x="640" y="400" width="1280" height="800" key="WELCOME_SCREEN/0.0.1280.779" timestamp="1779525619970" />
+    <state x="640" y="392" width="1280" height="784" key="WELCOME_SCREEN/0.0.1280.783" timestamp="1777924552756" />
+    <state x="640" y="393" width="1280" height="787" key="WELCOME_SCREEN/0.0.1280.787" timestamp="1777924546250" />
+    <state x="640" y="400" width="1280" height="800" key="WELCOME_SCREEN/0.0.1280.800" timestamp="1779171118188" />
+    <state x="640" y="389" width="1280" height="779" key="WELCOME_SCREEN/0.0.2560.1600" timestamp="1779521613022" />
+  </component>
+</application>

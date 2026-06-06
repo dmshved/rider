@@ -1,0 +1,34 @@
+<keymap version="1" name="Visual Studio copy 2" parent="Visual Studio">
+  <action id="ActivateAsmViewerToolWindow">
+    <keyboard-shortcut first-keystroke="ctrl alt 3" />
+  </action>
+  <action id="ActivateILToolWindow">
+    <keyboard-shortcut first-keystroke="ctrl alt 2" />
+  </action>
+  <action id="BuildWholeSolutionAction">
+    <keyboard-shortcut first-keystroke="ctrl b" />
+  </action>
+  <action id="CancelBuildAction">
+    <keyboard-shortcut first-keystroke="ctrl cancel" />
+  </action>
+  <action id="ChangesView.SetDefault" />
+  <action id="CloseProject">
+    <keyboard-shortcut first-keystroke="ctrl alt escape" />
+  </action>
+  <action id="CodeCompletion">
+    <keyboard-shortcut first-keystroke="ctrl j" />
+  </action>
+  <action id="FileChooser.TogglePathBar" />
+  <action id="ParameterInfo">
+    <keyboard-shortcut first-keystroke="ctrl space" />
+  </action>
+  <action id="Print" />
+  <action id="ToggleBreakpointEnabled" />
+  <action id="com.mituuz.fuzzier.util.MoveDownAction">
+    <keyboard-shortcut first-keystroke="ctrl j" />
+  </action>
+  <action id="com.mituuz.fuzzier.util.MoveUpAction">
+    <keyboard-shortcut first-keystroke="ctrl k" />
+  </action>
+  <action id="org.intellij.plugins.markdown.ui.actions.styling.ToggleBoldAction" />
+</keymap>

@@ -1,0 +1,10 @@
+<application>
+  <component name="AdvancedSettings">
+    <option name="settings">
+      <map>
+        <entry key="floating.codeToolbar.hide" value="true" />
+        <entry key="repository.view.enabled" value="true" />
+      </map>
+    </option>
+  </component>
+</application>

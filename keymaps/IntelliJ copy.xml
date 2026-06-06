@@ -1,0 +1,33 @@
+<keymap version="1" name="IntelliJ copy" parent="$default">
+  <action id="Console.TableResult.Reload" />
+  <action id="CopyElement" />
+  <action id="Debug">
+    <keyboard-shortcut first-keystroke="f5" />
+  </action>
+  <action id="GitLab.Merge.Request.List.Refresh" />
+  <action id="GitLab.Merge.Request.Refresh" />
+  <action id="Github.PullRequest.Details.Reload" />
+  <action id="Graph.RouteEdges" />
+  <action id="IntelliJ.AzureDevOps.Pull.Request.List.Refresh" />
+  <action id="Refresh" />
+  <action id="Rerun" />
+  <action id="RiderProjectDiagramApplyCurrentLayout" />
+  <action id="Run">
+    <keyboard-shortcut first-keystroke="ctrl f5" />
+  </action>
+  <action id="ShowBookmarks" />
+  <action id="StepInto">
+    <keyboard-shortcut first-keystroke="f11" />
+  </action>
+  <action id="StepOut">
+    <keyboard-shortcut first-keystroke="shift f11" />
+  </action>
+  <action id="StepOver">
+    <keyboard-shortcut first-keystroke="f10" />
+  </action>
+  <action id="SwitchHeaderSource" />
+  <action id="ToggleBookmark" />
+  <action id="TurnOffF10WinShortcut" />
+  <action id="Vcs.Log.Refresh" />
+  <action id="Vcs.RefreshFileHistory" />
+</keymap>

@@ -1,0 +1,3 @@
+````
+My minimalistic Rider config.
+````
